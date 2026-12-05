@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03T17:30:59.995Z",
+  "updated": "2026-12-05T23:20:17.343Z",
   "source": "LY10 automated match desk · ESPN/Sofascore score/status · FC Barcelona fixture schedule",
   "last": {
     "competition": "LA LIGA",
     "status": "FULL TIME",
     "home": "BARÇA",
-    "homeScore": 2,
+    "homeScore": 4,
     "awayScore": 1,
-    "away": "ATLÉTICO MADRID",
-    "kickoff": "2026-12-02T20:30Z",
-    "summary": "Barcelona 2–1 Atlético Madrid — full time."
+    "away": "CELTA VIGO",
+    "kickoff": "2026-12-05T20:00Z",
+    "summary": "Barcelona 4–1 Celta Vigo — full time."
   },
   "next": {
     "home": "REAL BETIS",
