@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-13T16:00:18.876Z",
+  "updated": "2026-12-19T20:17:14.567Z",
   "source": "LY10 automated match desk · ESPN/Sofascore score/status · FC Barcelona fixture schedule",
   "last": {
     "competition": "LA LIGA",
-    "status": "FULL TIME",
-    "home": "MÁLAGA",
-    "homeScore": 0,
-    "awayScore": 6,
-    "away": "BARÇA",
-    "kickoff": "2026-12-12T17:30Z",
-    "summary": "Málaga 0–6 Barcelona — full time."
+    "status": "LIVE",
+    "home": "BARÇA",
+    "homeScore": 2,
+    "awayScore": 0,
+    "away": "REAL SOCIEDAD",
+    "kickoff": "2026-12-19T20:00Z",
+    "summary": "Barcelona 2–0 Real Sociedad — live."
   },
   "next": {
     "home": "REAL BETIS",
